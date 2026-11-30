@@ -1,0 +1,460 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f6fb;
+    color: #1f2937;
+    line-height: 1.6;
+    padding: 30px 16px;
+}
+
+.container {
+    max-width: 760px;
+    margin: 30px auto;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+    overflow: hidden;
+}
+
+.header {
+    background: #173b70;
+    color: #ffffff;
+    padding: 28px 24px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #dbeafe;
+    font-size: 14px;
+}
+
+.content {
+    padding: 28px;
+}
+
+.section-title {
+    font-size: 19px;
+    color: #173b70;
+    margin-bottom: 18px;
+}
+
+.details {
+    display: grid;
+    gap: 12px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 13px 15px;
+    background: #f8fafc;
+    border: 1px solid #e5eaf1;
+    border-radius: 8px;
+}
+
+.detail-label {
+    color: #64748b;
+    font-weight: 600;
+}
+
+.detail-value {
+    color: #1f2937;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.status-box {
+    margin-top: 24px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    background: #ecfdf3;
+    border: 1px solid #bbf7d0;
+}
+
+.status-box h2 {
+    color: #166534;
+    margin-bottom: 6px;
+}
+
+.status-box p {
+    color: #166534;
+}
+
+.footer {
+    padding: 16px 24px;
+    text-align: center;
+    font-size: 13px;
+    color: #64748b;
+    border-top: 1px solid #e5eaf1;
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        margin: 12px auto;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .content {
+        padding: 18px;
+    }
+
+    .detail-row {
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    .detail-value {
+        text-align: left;
+    }
+}
+
+       /* Document verification form spacing */
+   .content form {
+       display: flex;
+       flex-direction: column;
+       gap: 12px;
+       max-width: 600px;
+       margin: 20px auto;
+   }
+
+.content form label {
+    display: block;
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+.content form input[type="text"],
+.content form input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background: #ffffff;
+}
+
+.content form button {
+    margin-top: 12px;
+    padding: 13px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+       /* Force proper spacing on verification form */
+   .content form {
+       display: flex !important;
+       flex-direction: column !important;
+       align-items: stretch !important;
+       gap: 18px !important;
+       max-width: 600px;
+       margin: 25px auto !important;
+   }
+
+.content form label {
+    display: block !important;
+    margin: 0 0 -10px 0 !important;
+    font-weight: 600;
+}
+
+.content form input[type="text"],
+.content form input[type="file"] {
+    display: block !important;
+    width: 100% !important;
+    padding: 14px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.content form button {
+    display: block !important;
+    width: 100% !important;
+    padding: 14px !important;
+    margin: 4px 0 0 !important;
+    border-radius: 8px;
+}
+
+.status-box.status-authentic {
+    background-color: #dcfce7 !important;
+    color: #166534 !important;
+    border: 1px solid #86efac !important;
+}
+
+.status-box.status-invalid {
+    background-color: #fee2e2 !important;
+    color: #991b1b !important;
+    border: 1px solid #fca5a5 !important;
+}
+
+/* Authentic result - green */
+.status-box.status-authentic h2,
+.status-box.status-authentic p {
+    color: #166534 !important;
+}
+
+/* Revoked, tampered or not found - red */
+.status-box.status-invalid {
+    background-color: #fee2e2 !important;
+    border: 1px solid #fca5a5 !important;
+}
+
+.status-box.status-invalid h2,
+.status-box.status-invalid p {
+    color: #991b1b !important;
+}
+
+
+       /* Premium Dark Navy + Teal Login Page */
+
+   body:has(.login-container) {
+       min-height: 100vh;
+       margin: 0;
+       padding: 24px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       font-family: "Segoe UI", Arial, sans-serif;
+       background:
+               radial-gradient(ellipse at top left, #123044 0%, transparent 45%),
+               #08111f;
+       color: #e8eef7;
+   }
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+    padding: 38px;
+    background: linear-gradient(145deg, #12243a, #0c1828);
+    border: 1px solid #294055;
+    border-radius: 20px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+}
+
+.login-container h1 {
+    color: #2dd4bf;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.login-container h2 {
+    color: #f1f7ff;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.login-container label {
+    color: #c5d3e2;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 13px 14px;
+    box-sizing: border-box;
+    background: #091525;
+    border: 1px solid #35485e;
+    border-radius: 8px;
+    color: #f1f7ff;
+    font-size: 14px;
+    outline: none;
+}
+
+.login-container input::placeholder {
+    color: #7f91a7;
+}
+
+.login-container input:focus {
+    border-color: #2dd4bf;
+    box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.12);
+}
+
+.login-container button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    background: #2dd4bf;
+    color: #06211f;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.login-container button:hover {
+    background: #5eead4;
+}
+
+.login-container p {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.login-container a {
+    color: #5eead4;
+    text-decoration: none;
+}
+
+.login-container a:hover {
+    text-decoration: underline;
+}
+
+.login-container .status-invalid {
+    margin: 0 0 18px;
+    padding: 12px;
+    background: #351b28;
+    border: 1px solid #7f3549;
+    border-radius: 8px;
+    color: #fda4af;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    body:has(.login-container) {
+        padding: 16px;
+    }
+
+    .login-container {
+        padding: 26px 22px;
+    }
+}
+
+
+/* Dark theme for file verification result */
+body:has(.container) {
+    background: radial-gradient(ellipse at top left, #123044 0%, transparent 45%), #08111f !important;
+    color: #e8eef7 !important;
+    min-height: 100vh;
+}
+
+body:has(.container) .container {
+    background: #0c1828 !important;
+    border: 1px solid #294055 !important;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35) !important;
+}
+
+body:has(.container) .header {
+    background: linear-gradient(145deg, #12243a, #0c1828) !important;
+    border-bottom: 1px solid #294055 !important;
+}
+
+body:has(.container) .header h1 {
+    color: #2dd4bf !important;
+}
+
+body:has(.container) .header p {
+    color: #c5d3e2 !important;
+}
+
+body:has(.container) .content {
+    background: #0c1828 !important;
+}
+
+body:has(.container) .section-title {
+    color: #f1f7ff !important;
+}
+
+body:has(.container) .footer {
+    color: #9aacc1 !important;
+    border-top-color: #294055 !important;
+}
+
+body:has(.container) .content > p {
+    color: #c5d3e2 !important;
+}
+
+body:has(.container) .content > p a {
+    color: #5eead4 !important;
+}
+
+
+/* Dark navy theme for verification result page */
+body:has(.container):not(:has(.login-container)) {
+    background:
+            radial-gradient(ellipse at top left, #123044 0%, transparent 45%),
+            #08111f !important;
+    color: #e8eef7 !important;
+    min-height: 100vh;
+}
+
+body:has(.container):not(:has(.login-container)) .container {
+    background: #0c1828 !important;
+    border: 1px solid #294055 !important;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35) !important;
+}
+
+body:has(.container):not(:has(.login-container)) .header {
+    background: linear-gradient(145deg, #12243a, #0c1828) !important;
+    border-bottom: 1px solid #294055 !important;
+}
+
+body:has(.container):not(:has(.login-container)) .header h1 {
+    color: #2dd4bf !important;
+}
+
+body:has(.container):not(:has(.login-container)) .header p {
+    color: #c5d3e2 !important;
+}
+
+body:has(.container):not(:has(.login-container)) .content {
+    background: #0c1828 !important;
+}
+
+body:has(.container):not(:has(.login-container)) .section-title {
+    color: #f1f7ff !important;
+}
+
+body:has(.container):not(:has(.login-container)) .footer {
+    color: #9aacc1 !important;
+    border-top-color: #294055 !important;
+}
+
+body:has(.container):not(:has(.login-container)) .content > p {
+    color: #c5d3e2 !important;
+}
+
+body:has(.container):not(:has(.login-container)) .content > p a {
+    color: #5eead4 !important;
+}
+
+
